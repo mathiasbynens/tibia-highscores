@@ -4,14 +4,14 @@
 import { computeBossBonuses } from './boss-points-utils.mjs';
 
 // Excluding coinciding achievements.
-export const MAX_ACHIEVEMENT_POINTS = 1_503;
+export const MAX_ACHIEVEMENT_POINTS = 1_520;
 
-export const MAX_REGULAR_CHARM_POINTS = 28_734;
-export const MAX_ECHO_WARDEN_CHARM_POINTS = 8_497;
+export const MAX_REGULAR_CHARM_POINTS = 29_484;
+export const MAX_ECHO_WARDEN_CHARM_POINTS = 8_722;
 export const MAX_CHARM_POINTS =
 	MAX_REGULAR_CHARM_POINTS + MAX_ECHO_WARDEN_CHARM_POINTS;
 
-export const MAX_BOSS_POINTS = 27_450;
+export const MAX_BOSS_POINTS = 27_800;
 export const MAX_BOSS_BONUSES = computeBossBonuses(MAX_BOSS_POINTS);
 
 // Prior to the Newhaven update [1], characters could rook themselves
